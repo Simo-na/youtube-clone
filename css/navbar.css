@@ -1,0 +1,86 @@
+header { 
+    position: fixed; 
+    inset: 0 0 auto;
+    height: 56px;
+    z-index: 20;
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    gap: 18px; 
+    padding: 0 20px; 
+    border-bottom: 1px solid #e5e5e5; 
+    background: #fff; }
+.left-nav, .middle-nav, .right-nav, .brand { 
+    display: flex; 
+    align-items: center; }
+.left-nav { 
+    min-width: 200px; 
+    gap: 16px; }
+.brand { 
+    gap: 4px; 
+    text-decoration: none; 
+    font-size: 20px; 
+    font-weight: 700; 
+    letter-spacing: -1px; }
+.logo { width: 32px; height: auto; }
+.hamburger-menu, .search-btn, .voice-btn, .bell-btn { 
+    border: 0; 
+    background: transparent; 
+    cursor: pointer; }
+.hamburger-menu { 
+    width: 40px; 
+    height: 40px; 
+    border-radius: 50%; 
+    font-size: 18px; }
+.hamburger-menu:hover, .search-btn:hover, .bell-btn:hover { 
+    background: #f2f2f2; }
+.middle-nav { 
+    flex: 1; 
+    justify-content: center; 
+    max-width: 700px; 
+    gap: 10px; }
+.search-field { 
+    width: min(100%, 540px); 
+    height: 40px; 
+    padding: 0 16px; 
+    border: 1px solid #ccc; 
+    border-radius: 20px; 
+    outline-color: #1c62b9; }
+.search-btn, .voice-btn, .bell-btn { 
+    width: 40px; 
+    height: 40px; 
+    border-radius: 50%; }
+.search-btn { 
+    margin-left: -58px; }
+.voice-btn { background: #f2f2f2; }
+.right-nav { 
+    min-width: 200px; 
+    justify-content: flex-end; 
+    gap: 10px; }
+.create-btn { 
+    padding: 9px 13px; 
+    border: 0; 
+    border-radius: 18px; 
+    background: #f2f2f2; 
+    cursor: pointer; }
+.create-btn:hover, .voice-btn:hover { 
+    background: #dedede; }
+.profile-pic { 
+    width: 32px; 
+    height: 32px; 
+    border-radius: 50%; 
+    object-fit: cover; }
+@media (max-width: 760px) { 
+    header { 
+        padding: 0 10px; }
+    .left-nav { 
+        min-width: auto; }
+    .brand span, .create-btn, .voice-btn { 
+        display: none; }
+    .middle-nav { 
+        justify-content: flex-end; }
+    .search-field { 
+        display: none; }
+    .search-btn { 
+        margin: 0; }
+    .right-nav { min-width: auto; } }

@@ -1,0 +1,62 @@
+.categories { 
+    display: flex; 
+    gap: 10px; 
+    overflow-x: auto; 
+    margin-bottom: 22px; }
+.category-btn { 
+    flex: none; 
+    border: 0; 
+    border-radius: 8px; 
+    padding: 8px 12px; 
+    background: #f2f2f2; 
+    font-size: 14px; 
+    cursor: pointer; }
+.category-btn:hover { 
+    background: #ddd; }
+.category-btn.selected { 
+    background: #0f0f0f; 
+    color: white; }
+.video-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); 
+    gap: 34px 16px; }
+.thumbnail-link, .related-thumbnail { 
+    position: relative; 
+    display: block; }
+.thumbnail { 
+    width: 100%; 
+    aspect-ratio: 16/9; 
+    display: block; 
+    object-fit: cover; 
+    border-radius: 10px; }
+.duration { 
+    position: absolute; 
+    right: 5px; 
+    bottom: 5px; 
+    padding: 3px 4px; 
+    border-radius: 4px; 
+    background: #0f0f0f; 
+    color: #fff; 
+    font-size: 12px; 
+    font-weight: 700; }
+.video-info { 
+    display: flex; 
+    gap: 12px; 
+    padding-top: 10px; }
+.channel-picture { 
+    width: 36px; 
+    height: 36px; 
+    border-radius: 50%; 
+    object-fit: cover; }
+.video-text { 
+    min-width: 0; }
+.video-text a, .related-text a { 
+    text-decoration: none; }
+.video-text h3, .related-text h3 { 
+    margin: 0 0 6px; 
+    font-size: 16px; 
+    line-height: 1.25; }
+.video-text p, .related-text p { 
+    margin: 3px 0; 
+    color: #606060; 
+    font-size: 13px; }

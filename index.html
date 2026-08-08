@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Clone</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+  <link rel="stylesheet" href="css/videos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="left-nav">
+      <button class="hamburger-menu" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+      <a class="brand" href="index.html"><img class="logo" src="icons/youtube-logo.png" alt="YouTube logo"><span>YouTube</span></a>
+    </div>
+    <form class="middle-nav" role="search">
+      <input type="search" placeholder="Search" class="search-field" aria-label="Search videos">
+      <button class="search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <button class="voice-btn" type="button" aria-label="Search with your voice"><i class="fa-solid fa-microphone"></i></button>
+    </form>
+    <div class="right-nav"><button class="create-btn"><i class="fa-solid fa-plus"></i> Create</button><button class="bell-btn" aria-label="Notifications"><i class="fa-solid fa-bell"></i></button><img class="profile-pic" src="images/profile1.png" alt="Your profile"></div>
+  </header>
+  <aside class="sidebar" aria-label="Main navigation">
+    <a class="sidebar-link active" href="index.html"><i class="fa-solid fa-house"></i><span>Home</span></a>
+    <a class="sidebar-link" href="#shorts"><i class="fa-solid fa-circle-play"></i><span>Shorts</span></a>
+    <a class="sidebar-link" href="#subscriptions"><i class="fa-solid fa-photo-film"></i><span>Subscriptions</span></a>
+    <a class="sidebar-link" href="#music"><i class="fa-solid fa-music"></i><span>Music</span></a>
+    <a class="sidebar-link" href="#gaming"><i class="fa-solid fa-gamepad"></i><span>Gaming</span></a>
+    <a class="sidebar-link" href="#news"><i class="fa-solid fa-newspaper"></i><span>News</span></a>
+    <a class="sidebar-link" href="#sports"><i class="fa-solid fa-trophy"></i><span>Sports</span></a>
+    <a class="sidebar-link" href="#liked"><i class="fa-solid fa-heart"></i><span>Liked videos</span></a>
+  </aside>
+  <main>
+    <section class="categories" aria-label="Video categories">
+      <button class="category-btn selected">All</button><button class="category-btn">Music</button><button class="category-btn">Gaming</button><button class="category-btn">Programming</button><button class="category-btn">Live</button><button class="category-btn">News</button><button class="category-btn">Football</button><button class="category-btn">Podcasts</button><button class="category-btn">Shonen manga</button><button class="category-btn">Movies</button><button class="category-btn">Documentaries</button><button class="category-btn">Mixes</button><button class="category-btn">Web Development</button><button class="category-btn">Comedy</button><button class="category-btn">Comic books</button><button class="category-btn">AI</button><button class="category-btn">Technology</button><button class="category-btn">Animals</button><button class="category-btn">Anime</button><button class="category-btn">Computer Hardware</button><button class="category-btn">Watched</button><button class="category-btn">Recently Added</button><button class="category-btn">New to you</button>
+    </section>
+    <section class="video-grid" aria-label="Videos"></section>
+  </main>
+  <script src="js/videos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
